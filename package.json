@@ -1,0 +1,9 @@
+{
+  "name": "neon-dash",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A one-button neon arcade game built with vanilla HTML, CSS, and JavaScript.",
+  "scripts": {
+    "dev": "npx --yes http-server -p 5173 -c-1 -o ."
+  }
+}

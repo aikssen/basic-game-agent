@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Neon Dash</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div id="app">
+      <canvas id="game" width="800" height="450"></canvas>
+
+      <header id="hud">
+        <div class="hud-item">
+          <span class="hud-label">SCORE</span>
+          <span id="score" class="hud-value">0</span>
+        </div>
+        <div class="hud-item">
+          <span class="hud-label">BEST</span>
+          <span id="best" class="hud-value">0</span>
+        </div>
+        <button id="sound" class="icon-btn" title="Toggle sound" aria-label="Toggle sound">
+          <span id="sound-on">&#9834;</span>
+          <span id="sound-off" class="hidden">&#9788;</span>
+        </button>
+      </header>
+
+      <section id="screen-start" class="overlay">
+        <h1 class="title">
+          <span class="glow cyan">NEON</span>
+          <span class="glow pink">DASH</span>
+        </h1>
+        <p class="tagline">One button. Infinite run. Don't blink.</p>
+        <ul class="instructions">
+          <li><kbd>Space</kbd> &middot; <kbd>Click</kbd> &middot; <kbd>Tap</kbd> to jump</li>
+          <li>Hold for a higher jump</li>
+          <li>Survive longer for a higher score</li>
+        </ul>
+        <button id="play" class="primary">PRESS START</button>
+      </section>
+
+      <section id="screen-over" class="overlay hidden">
+        <h2 class="title small">
+          <span class="glow pink">GAME</span>
+          <span class="glow cyan">OVER</span>
+        </h2>
+        <div class="result">
+          <div>
+            <span class="hud-label">SCORE</span>
+            <span id="final-score" class="hud-value">0</span>
+          </div>
+          <div>
+            <span class="hud-label">BEST</span>
+            <span id="final-best" class="hud-value">0</span>
+          </div>
+        </div>
+        <p id="new-best" class="badge hidden">NEW BEST</p>
+        <button id="restart" class="primary">DASH AGAIN</button>
+      </section>
+    </div>
+
+    <script src="game.js"></script>
+  </body>
+</html>
